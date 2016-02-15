@@ -1,4 +1,3 @@
-#Registro
 ##Como:
 **Potencial cliente**
 ##Quiero:
