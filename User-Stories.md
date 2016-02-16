@@ -5,3 +5,5 @@
 * [[Crear Recurso]]
 
 * [[Editar Recurso]]
+
+* [[Mapear Reservas]]
