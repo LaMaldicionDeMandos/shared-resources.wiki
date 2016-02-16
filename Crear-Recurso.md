@@ -8,10 +8,12 @@
 * Ponerle nombre
 * Definir Unidad de tiempo
 * Agregar un comentario
+* Asignarle un color
 
 ## Criterio de Aceptación:
 * Recurso creado
 * El recurso tiene una unidad de tiempo definida
+* Tiene un color asignado
 
 ## Comentarios
 **Las unidades de tiempo pueden ser:**
