@@ -7,3 +7,5 @@
 * [[Editar Recurso]]
 
 * [[Mapear Reservas]]
+
+* [[Ver Reservas]]
