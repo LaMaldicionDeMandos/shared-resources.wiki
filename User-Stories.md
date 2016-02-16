@@ -1,1 +1,3 @@
-[[Registro]]
+* [[Registro]]
+
+* [[Creación de administrador]]
