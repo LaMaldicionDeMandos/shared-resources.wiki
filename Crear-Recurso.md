@@ -7,6 +7,7 @@
 ## Para eso necesito:
 * Ponerle nombre
 * Definir Unidad de tiempo
+* Agregar un comentario
 
 ## Criterio de Aceptación:
 * Recurso creado
