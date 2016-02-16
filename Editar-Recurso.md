@@ -6,6 +6,7 @@
 **Cambiarle alguna características**
 ## Para eso necesito:
 * Poder Activarlo o desactivarlo
+* Cambiarle el comentario
 * Mapear recursos
 
 ## Criterio de Aceptación:
