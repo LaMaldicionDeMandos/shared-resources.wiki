@@ -6,6 +6,6 @@
 
 * [[Editar Recurso]]
 
-* [[Mapear Reservas (Admin)]]
+* [[Mapear Reservas]]
 
-* [[Ver Reservas]]
+* [[Ver Reservas (Admin)]]
