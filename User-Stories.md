@@ -9,3 +9,5 @@
 * [[Mapear Reservas]]
 
 * [[Ver Reservas (Admin)]]
+
+* [[Editar Reservas (Admin)]]
