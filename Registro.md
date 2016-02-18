@@ -10,5 +10,5 @@
 
 ##Criterio de aceptación:
 * Creación de Complejo
-* Creación de un usuario Administrador
+* Creación de un usuario Root, este puede crear y modifica otros admins, y no se le pueden quitar permisos 
 * Envío de credenciales del usuario por email
