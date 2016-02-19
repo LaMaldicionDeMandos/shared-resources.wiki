@@ -23,3 +23,5 @@
 * [[Ver Vencimientos]]
 
 * [[Asignar Usuario]]
+
+* [[Registro de usuario]]
