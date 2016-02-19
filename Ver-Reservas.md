@@ -15,3 +15,4 @@
 * Si hay 2 tercios del día libre, se verá del color del recurso clarito. 
 * Si hay 1 tercio del día libre, se verá del color del recurso un poco mas oscuro.
 * Si no tiene el día libre, se verá del color del recurso.
+* Si un recurso fue reservado por mi, se muestra con un icono.
