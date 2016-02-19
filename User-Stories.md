@@ -13,3 +13,5 @@
 * [[Editar Reservas (Admin)]]
 
 * [[Modificar Admin]]
+
+* [[Comprar Paquetes de Usuarios]]
