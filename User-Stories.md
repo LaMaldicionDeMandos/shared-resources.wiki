@@ -15,3 +15,5 @@
 * [[Modificar Admin]]
 
 * [[Comprar Paquetes de Usuarios]]
+
+* [[Cobrar usuarios]]
