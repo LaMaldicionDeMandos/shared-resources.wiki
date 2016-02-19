@@ -28,4 +28,6 @@
 
 * [[Ver Reservas]]
 
-* [[Ver Reservas del dia]]
+* [[Ver Reservas del día]]
+
+* [[Reservar un recurso]]
