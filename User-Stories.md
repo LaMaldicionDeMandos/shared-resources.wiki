@@ -25,3 +25,5 @@
 * [[Asignar Usuario]]
 
 * [[Registro de usuario]]
+
+* [[Ver Reservas]]
