@@ -27,3 +27,5 @@
 * [[Registro de usuario]]
 
 * [[Ver Reservas]]
+
+* [[Ver Reservas del dia]]
